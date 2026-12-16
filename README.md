@@ -1,0 +1,116 @@
+## Datatypes-Read and Print a String in Python
+Aim
+To write a Python program to read a string from the user and then print it.
+
+Algorithm
+Assign a variable named men_stepped_on_the_moon.
+Use input() to read a string from the user and store it in the variable.
+Print the value stored in the variable.
+Program
+~~~
+men_stepped_on_the_moon = input("Enter the name of men who stepped on the moon: ")
+print(men_stepped_on_the_moon)
+~~~
+Output:
+<img width="1616" height="771" alt="image" src="https://github.com/user-attachments/assets/5fc68047-69ae-4d82-8936-23f877a7eb7c" />
+Result
+Thus the program To write a Python program to read a string from the user and then print it has been executed sucessfully.
+##  Datatypes-Complex Number Creation in Python
+🎯 Aim
+To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts.
+
+🧠 Algorithm
+Read an integer input from the user and assign it to the variable a (real part).
+Read another integer input from the user and assign it to the variable b (imaginary part).
+Create a complex number x using the complex(a, b) function.
+Print the complex number x.
+Print the real part of x using x.real.
+Print the imaginary part of x using x.imag.
+💻 Program
+~~~
+a = int(input("Enter the real part: "))
+b = int(input("Enter the imaginary part: "))
+x = complex(a, b)
+print("The complex number is:", x)
+print("Real part:", x.real)
+print("Imaginary part:", x.imag)
+~~~
+Output:
+<img width="1510" height="730" alt="image" src="https://github.com/user-attachments/assets/ddc877cd-ad5a-4d11-b261-35f6bf65f1d1" />
+Result
+Thus the program To write a Python program that reads two integers, creates a complex number using them, and then prints the complex number along with its real and imaginary parts has been executed sucessfully.
+## Datatypes-Character Literal in Python
+🎯 Aim
+To write a Python program that prints the characters 'T' and 'a' using character literals.
+
+🧠 Algorithm
+Print the character 'T'.
+Print the character 'a'.
+🧾 Program
+~~~
+print('T')
+print('a')
+~~~
+Output
+<img width="1282" height="605" alt="image" src="https://github.com/user-attachments/assets/b7e1c9d8-ad86-4237-bbc4-fe53421671da" />
+
+Result
+Thus the program To write a Python program that prints the characters 'T' and 'a' using character literal has been executed sucessfully
+
+Datatypes-Boolean Expression Evaluation in Python
+🎯 Aim
+To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False.
+
+🧠 Algorithm
+Set variable a to the result of the expression 0 == True.
+Set variable b to the result of the expression False == False.
+Set variable c to the result of the expression True + True.
+Set variable d to the result of the expression False + 9.
+Print the value of a with the label "a is".
+Print the value of b with the label "b is".
+Print the value of c with the label "c:".
+Print the value of d with the label "d:".
+💻 Program
+~~~
+a = (0 == True)
+b = (False == False)
+c = True + True
+d = False + 9
+
+print("a is", a)
+print("b is", b)
+print("c:", c)
+print("d:", d)
+~~~
+
+Output
+<img width="1277" height="617" alt="image" src="https://github.com/user-attachments/assets/2f477892-23b2-4f8b-bfcd-85e0b3565aaf" />
+
+Result
+Thus the program To write a Python program that evaluates and prints the results of boolean and arithmetic expressions involving True and False has been executed sucessfully.
+
+## Conditional Statements in Python: Even or Odd Checker
+🎯 Aim
+To write a Python program to check whether the given number is even or odd using if...else statements.
+
+🧠 Algorithm
+Get an input from the user.
+Convert the input to an integer and store it in a variable a.
+Use the modulo operator % to check if a % 2 == 0.
+If true, print "EVEN".
+Else, print "ODD".
+End the program.
+🧾 Program
+~~~
+a = int(input("Enter a number: "))
+
+if a % 2 == 0:
+    print("EVEN")
+else:
+    print("ODD")
+~~~
+Output:
+<img width="1275" height="601" alt="image" src="https://github.com/user-attachments/assets/bdc2acda-4119-4876-b3b9-6763f791d9c7" />
+
+Result
+Thus the program To write a Python program to check whether the given number is even or odd using if...else statements is executed sucessfily.
