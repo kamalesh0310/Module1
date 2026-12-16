@@ -1,6 +1,6 @@
 ## Datatypes-Read and Print a String in Python
 Aim:
-To write a Python program to read a string from the user and then print it.
+  To write a Python program to read a string from the user and then print it.
 
 Algorithm
 Assign a variable named men_stepped_on_the_moon.
